@@ -1,0 +1,128 @@
+# AvioWeave Boating School
+
+![AvioWeave Boating School social preview placeholder: no artwork exists yet, see "Artwork" below](docs/social-preview-640.jpg)
+
+A boating-safety trainer that runs in your browser, built on the same drill engine as
+[AvioWeave Ground School](https://github.com/avioweave/ground-school) (flight training). Each course drills one
+piece of boater know-how until it sticks. Course 1, **Aids to navigation: buoys and daymarks**, is a complete,
+playable course on the U.S. lateral buoyage system (color, shape, number and light). The rest of the catalog
+(navigation rules, required safety equipment, VHF radio and the distress call, knots) is listed as planned, the
+way Ground School lists "Coming soon" courses.
+
+Live: https://avioweave.github.io/boating-school/ (once Pages is enabled for this repo)
+
+The site opens on a catalog of every course: released courses show a one-line description and how many items
+you have mastered and open with a click; planned courses show as **Coming soon** cards. This is a study aid, not
+a NASBLA-approved boating safety course — see [docs/SOURCES.md](docs/SOURCES.md), including Virginia's own
+boater-education requirement, which this site does not satisfy.
+
+## Why this repo exists
+
+[Ground School](https://github.com/avioweave/ground-school) spent several releases pulling a generic "packs drive
+the page" course engine out of its aviation-only code: a **training pack** now names everything topic-specific (the
+title, colors, course catalog, courses and art), while the engine (the drill, rounds and breaks, spaced-repetition
+scheduling, per-pack progress storage, the Progress view) knows no topic. This repo is the proof that the pattern
+actually generalizes: a second, unrelated subject (recreational boating) built as a real pack, reusing the engine
+as it stands today.
+
+**This repo's `src/` and `vendor/` folders are a copy of Ground School's platform engine, not a shared dependency
+yet.** Lewis's plan, in order: prove the platform works for a second subject first (this repo), then extract the
+engine into its own package that both Ground School and this site depend on. Until that extraction happens, a fix
+or feature added to one engine copy has to be ported to the other by hand. See "Files duplicated from Ground
+School" below for exactly what that means in practice.
+
+## Course 1: Aids to navigation (buoys and daymarks)
+
+The U.S. lateral buoyage system (IALA Region B), from 33 CFR Part 62 and the U.S. Coast Guard's public booklet
+"What You Need to Know About the Markers on the Water" (see [docs/SOURCES.md](docs/SOURCES.md)):
+
+- Green can and lighted buoys mark the **port-hand** (left) side of a channel, entering from open water, with
+  **odd** numbers.
+- Red nun and lighted buoys mark the **starboard-hand** (right) side, with **even** numbers — "**red, right,
+  returning**."
+- Preferred channel marks (red/green bands), safe water marks (red/white stripes, a red sphere topmark),
+  isolated danger marks (black with red bands, two black spheres) and special marks (solid yellow).
+
+Every new mark is taught on an intro card before it is ever tested; there is no clock; "?" reveals the answer and
+counts as learning, not a miss; a round ends on a break card; progress is saved per browser and can be exported.
+
+## Catalog (planned topics)
+
+- **Navigation rules: who gives way** — give-way vs. stand-on vessels, meeting/crossing/overtaking, and the sound
+  signals that go with them (33 CFR Part 83, Rules 13-17 and 34).
+- **Required safety equipment** — PFDs by type, fire extinguishers by boat length, visual distress signals,
+  navigation lights by vessel size (33 CFR Part 175, 46 CFR Part 25).
+- **VHF radio and the distress call** — Channel 16, calling another boat, and the Mayday format.
+- **Knots and line-handling terms** — vocabulary plus the cleat hitch, bowline and clove hitch.
+
+## Roadmap (Lewis's bigger vision, not built yet)
+
+Beyond the core boating curriculum above, the plan is to generalize further, the way Ground School grew advanced
+tracks on top of its core curriculum:
+
+- **Boating specialty tracks**: harbor master, tugboat operations, search and rescue (parallel to Ground School's
+  advanced/specialty courses).
+- **Other licensing subjects on the same engine**: driver's education, motorcycle licensing, and commercial
+  driver's license (CDL) training.
+
+None of this is built; it is recorded here so the intent is not lost before the platform extraction happens.
+
+## Artwork
+
+**No course artwork exists yet for this pack.** `docs/social-preview-640.jpg` referenced above is a placeholder
+that does **not** exist in this repo — do not assume it was generated. Course cards render a neutral CSS
+placeholder until real artwork (and a real social-preview image) is commissioned, the same way Ground School
+ships new courses before their art arrives.
+
+## Files duplicated from Ground School (to collapse into a shared dependency later)
+
+Copied as-is or lightly trimmed from `avioweave/ground-school`'s `feature/platform` branch (its own repo and
+branch were left untouched; only read from, never pushed to):
+
+- `src/app.js`, `src/catalog-view.js`, `src/catalog-data.js`, `src/progress-view.js`, `src/progress.js`,
+  `src/session.js`, `src/pack.js`, `src/storage.js`, `src/keys.js`, `src/scheduler.js`, `src/drill.js`,
+  `src/scorer.js`, `src/audio.js`, `src/figures.js` — the whole pack-neutral engine.
+- `src/tools/index.js` and `src/tools/dial/` — the tool registry and the one reference tool this pack uses
+  (Ground School's other tools — plotter, VOR, flight computer, radio mic — are aviation-specific and were left
+  out, not duplicated).
+- `vendor/anywhere-store/` — the IndexedDB/localStorage progress store.
+- `style.css`, `index.html` (with the `three.js` import map removed; this pack has no 3D course yet).
+- `templates/starter-pack/` — the copy-me example pack, used as-is to build `packs/boating/`.
+- `test/lib/harness.mjs`, `test/leak-rule.mjs` — the browser-test harness and the "no question answers itself"
+  rule, shared verbatim.
+- `scripts/pack-meta.mjs` — writes `index.html`'s `<head>` meta block from the default pack.
+- `docs/COURSE-API.md`, `docs/BUILD-YOUR-OWN.md` — the course-authoring and pack-authoring guides.
+
+**Trimmed, not copied:** Ground School's aviation course folders (`src/courses/*`), its aviation-only tools
+(plotter, VOR, flight computer, flight calculator, navlog row, radio mic), and the vendored `three.js` /
+AvioWeave Hangar / AvioWeave Cockpit libraries (only needed for the 3D airplane model, which this pack's courses
+don't use). `test/pack.test.mjs`, `test/pack-browser.mjs`, `scripts/test.mjs` and the buoyage course's own tests
+were rewritten for this repo's smaller catalog (one real course, no aviation-specific assertions), not copied.
+
+When the platform extraction happens, the files listed above move into a published `@avioweave/platform` (or
+similar) package; this repo's `src/`, `vendor/anywhere-store/`, `test/lib/harness.mjs`, `test/leak-rule.mjs`,
+`scripts/pack-meta.mjs` and `templates/starter-pack/` would then be deleted in favor of a dependency, same as
+Ground School's. Until then, a fix made in one repo's copy should be ported to the other by hand.
+
+## Build your own training pack
+
+See [docs/BUILD-YOUR-OWN.md](docs/BUILD-YOUR-OWN.md) (copied from Ground School, lightly adapted for this repo's
+pack ids). `packs/boating/` is this pack; `templates/starter-pack/` is the tiny example pack to copy for a new one.
+
+## Running it locally
+
+```sh
+python3 -m http.server 8000      # or any static file server
+# open http://localhost:8000/
+```
+
+## Tests
+
+```sh
+npm test                                 # unit tests: pack manifests, the buoyage course's facts and contract
+npm run test:course -- buoyage           # + the buoyage course's own browser suite (needs Playwright + Chromium)
+npm run test:framework                   # the platform suite (packs, rounds, breaks, Progress) on the starter pack
+npm run test:all                         # everything
+```
+
+MIT licensed (see [LICENSE](LICENSE)). A study aid, not an official training source.

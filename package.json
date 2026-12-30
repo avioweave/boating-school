@@ -1,0 +1,42 @@
+{
+  "name": "@avioweave/boating-school",
+  "version": "0.1.0",
+  "description": "AvioWeave Boating School. A browser boating-safety trainer: aids to navigation (buoys and daymarks), with navigation rules, required equipment and VHF radio on the way. Part of the AvioWeave family.",
+  "type": "module",
+  "files": [
+    "src/",
+    "vendor/",
+    "packs/",
+    "templates/",
+    "assets/",
+    "index.html",
+    "style.css",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:course": "node scripts/test.mjs course",
+    "test:framework": "node scripts/test.mjs framework",
+    "test:all": "node scripts/test.mjs all",
+    "test:live": "node scripts/test.mjs live --base https://avioweave.github.io/boating-school/"
+  },
+  "keywords": [
+    "avioweave",
+    "boating",
+    "boat-safety",
+    "navigation",
+    "aids-to-navigation",
+    "spaced-repetition"
+  ],
+  "author": "Lewis Moten",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avioweave/boating-school.git"
+  },
+  "homepage": "https://avioweave.github.io/boating-school/",
+  "bugs": {
+    "url": "https://github.com/avioweave/boating-school/issues"
+  }
+}

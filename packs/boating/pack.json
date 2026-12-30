@@ -1,0 +1,54 @@
+{
+  "$comment": "The boating pack: AvioWeave Boating School. Points at packs/boating/courses and packs/boating/catalog.json. Paths are relative to this file.",
+  "id": "boating",
+  "title": "AvioWeave Boating School",
+  "brand": {
+    "name": "AvioWeave",
+    "accent": "Weave",
+    "product": "Boating School"
+  },
+  "tagline": "Free study for recreational boaters, right in your browser: pick a topic and drill it until it sticks.",
+  "description": "Free, interactive study for recreational boaters in your browser: aids to navigation (buoys and daymarks) now, with navigation rules, required equipment and VHF radio calls on the way.",
+  "palette": {
+    "--bg": "#071b24",
+    "--panel": "#0d2a36",
+    "--panel-2": "#113848",
+    "--line": "#1f4a5c",
+    "--accent": "#2fb8c9",
+    "--accent-ink": "#00222a",
+    "--l-bg": "#071b24",
+    "--l-card": "#0d2a36",
+    "--l-line": "#1f4a5c",
+    "--l-accent": "#2fb8c9"
+  },
+  "catalog": "catalog.json",
+  "courses": "courses/index.js",
+  "art": "art/",
+  "storage": {
+    "id": "avioweave-boating-school",
+    "format": "avioweave-boating-school-progress"
+  },
+  "about": [
+    "A study aid for recreational boaters, built on the same drill engine as AvioWeave Ground School (flight training): pick a topic and it teaches each new idea before testing it, then keeps bringing back whatever you still miss.",
+    "Sources are public-domain U.S. Coast Guard material and Virginia's boating education requirement. Course 1, aids to navigation, is the first complete, playable course; the rest of the catalog lists the planned topics. This is a study aid, not a substitute for a NASBLA-approved boating safety course where one is legally required."
+  ],
+  "credits": [
+    {
+      "what": "Drill engine",
+      "who": "Shared with AvioWeave Ground School (copied in for now; see README)",
+      "license": "MIT"
+    },
+    {
+      "what": "Buoy and daymark drawings",
+      "who": "Drawn for this pack from U.S. Coast Guard descriptions"
+    }
+  ],
+  "docs": "https://github.com/avioweave/boating-school/blob/main/docs/BUILD-YOUR-OWN.md",
+  "meta": {
+    "url": "https://avioweave.github.io/boating-school/",
+    "image": "https://avioweave.github.io/boating-school/docs/social-preview.jpg",
+    "imageWidth": 1280,
+    "imageHeight": 640,
+    "imageAlt": "AvioWeave Boating School: red and green channel buoys, a chart, and a VHF radio"
+  }
+}

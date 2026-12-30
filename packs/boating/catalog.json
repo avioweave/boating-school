@@ -1,0 +1,53 @@
+{
+  "$comment": "The course catalog for the boating pack: what the landing page, the catalog pages and the Progress view show. A course whose id is in courses/index.js shows as released by itself; never type \"released\".",
+  "statuses": { "released": "Released", "building": "Building", "planned": "Coming soon", "considering": "Considering", "bonus": "Bonus" },
+  "sections": [
+    { "id": "curriculum", "title": "Courses", "line": "The courses in teaching order.", "plannedLine": "Next on the list." }
+  ],
+  "groups": [
+    { "slug": "navigation", "title": "Navigation", "order": 1, "art": null, "line": "Finding your way and staying clear of other boats." },
+    { "slug": "safety", "title": "Safety aboard", "order": 2, "art": null, "line": "What the law requires you to carry, and how to use it." },
+    { "slug": "communications", "title": "Radio", "order": 3, "art": null, "line": "Calling for help and talking to other boats." },
+    { "slug": "skills", "title": "Boat handling", "order": 4, "art": null, "line": "Practical knots and terms every boater should know." }
+  ],
+  "paths": [
+    { "id": "boat-virginia", "title": "Virginia boater education", "line": "The topics a NASBLA-approved Virginia course covers (study aid only; this does not issue a certificate).", "courses": ["buoyage", "navrules", "safety-equipment", "radio-vhf", "knots"] }
+  ],
+  "courses": [
+    {
+      "id": "buoyage", "title": "Aids to navigation: buoys and daymarks", "section": "curriculum", "status": "building", "group": "navigation",
+      "summary": "Read the U.S. lateral buoyage system: color, shape, number and light tell you which side to keep a mark on.",
+      "notes": "",
+      "cover": ["Green vs. red, can vs. nun", "\"Red, right, returning\"", "Odd vs. even numbering", "Preferred channel, safe water, isolated danger and special marks", "Lighted buoys"],
+      "related": ["navrules"], "sources": ["33 CFR Part 62", "USCG \"What You Need to Know About the Markers on the Water\""], "art": false
+    },
+    {
+      "id": "navrules", "title": "Navigation rules: who gives way", "section": "curriculum", "status": "planned", "group": "navigation",
+      "summary": "Give-way vs. stand-on, meeting, crossing and overtaking, and the sound signals that go with them.",
+      "notes": "Planned: meeting head-on (both turn starboard), crossing (give way to a vessel on your starboard side), overtaking (the overtaking vessel always gives way), one/two/three short blasts, the five-short-blast danger signal.",
+      "cover": ["Give-way and stand-on vessels", "Meeting, crossing, overtaking", "Sound signal meanings", "The danger signal"],
+      "related": ["buoyage"], "requires": ["buoyage"], "sources": ["33 CFR Part 83 (Inland Navigation Rules), Rules 13-17 and 34"], "art": false
+    },
+    {
+      "id": "safety-equipment", "title": "Required safety equipment", "section": "curriculum", "status": "planned", "group": "safety",
+      "summary": "PFDs by type, fire extinguishers by boat length, visual distress signals, and navigation lights by vessel size.",
+      "notes": "Planned: wearable PFD types I/II/III/V plus a throwable Type IV; fire extinguisher classes (B-1/B-2) by boat length; day and night visual distress signals for boats 16 ft and over; sidelights, sternlight and masthead light by vessel length and type.",
+      "cover": ["PFD types and when a throwable is also required", "Fire extinguisher classes by boat length", "Visual distress signals, day and night", "Navigation lights by vessel size"],
+      "related": ["buoyage"], "sources": ["USCG \"A Boater's Guide to the Federal Requirements for Recreational Boats\"", "33 CFR Part 175", "46 CFR Part 25"], "art": false
+    },
+    {
+      "id": "radio-vhf", "title": "VHF radio and the distress call", "section": "curriculum", "status": "planned", "group": "communications",
+      "summary": "Channel 16, calling another boat, and the Mayday format for a real emergency.",
+      "notes": "Planned: Channel 16 is hailing and distress only; move a working call to a working channel; a Mayday gives Mayday x3, vessel name/call sign, position, nature of distress, number aboard, and assistance needed.",
+      "cover": ["Channel 16: hailing and distress", "Calling another vessel and switching channels", "The Mayday format"],
+      "related": ["safety-equipment"], "sources": ["FCC Vessel Bridge-to-Bridge Radiotelephone rules", "USCG Boating Safety: Mayday procedure"], "art": false
+    },
+    {
+      "id": "knots", "title": "Knots and line-handling terms", "section": "curriculum", "status": "planned", "group": "skills",
+      "summary": "Cleat hitch, bowline, clove hitch and the words for line, bow, stern, port and starboard.",
+      "notes": "Planned: at minimum the vocabulary (line, cleat, bow/stern/port/starboard line, fender) plus the cleat hitch and bowline tied step by step.",
+      "cover": ["Line-handling vocabulary", "Cleat hitch", "Bowline", "Clove hitch"],
+      "related": [], "sources": ["USCG Auxiliary boating skills material"], "art": false
+    }
+  ]
+}
