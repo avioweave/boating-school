@@ -1,5 +1,8 @@
 # AvioWeave Boating School
 
+<img src="icon.svg" width="72" height="72" alt="icon" align="right">
+
+
 ![AvioWeave Boating School social preview placeholder: no artwork exists yet, see "Artwork" below](docs/social-preview-640.jpg)
 
 A boating-safety trainer that runs in your browser, built on the same drill engine as
