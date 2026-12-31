@@ -1,53 +1,192 @@
 {
   "$comment": "The course catalog for the boating pack: what the landing page, the catalog pages and the Progress view show. A course whose id is in courses/index.js shows as released by itself; never type \"released\".",
-  "statuses": { "released": "Released", "building": "Building", "planned": "Coming soon", "considering": "Considering", "bonus": "Bonus" },
+  "statuses": {
+    "released": "Released",
+    "building": "Building",
+    "planned": "Coming soon",
+    "considering": "Considering",
+    "bonus": "Bonus"
+  },
   "sections": [
-    { "id": "curriculum", "title": "Courses", "line": "The courses in teaching order.", "plannedLine": "Next on the list." }
+    {
+      "id": "curriculum",
+      "title": "Courses",
+      "line": "The courses in teaching order.",
+      "plannedLine": "Next on the list."
+    }
   ],
   "groups": [
-    { "slug": "navigation", "title": "Navigation", "order": 1, "art": null, "line": "Finding your way and staying clear of other boats." },
-    { "slug": "safety", "title": "Safety aboard", "order": 2, "art": null, "line": "What the law requires you to carry, and how to use it." },
-    { "slug": "communications", "title": "Radio", "order": 3, "art": null, "line": "Calling for help and talking to other boats." },
-    { "slug": "skills", "title": "Boat handling", "order": 4, "art": null, "line": "Practical knots and terms every boater should know." }
+    {
+      "slug": "navigation",
+      "title": "Navigation",
+      "order": 1,
+      "art": null,
+      "line": "Finding your way and staying clear of other boats."
+    },
+    {
+      "slug": "safety",
+      "title": "Safety aboard",
+      "order": 2,
+      "art": null,
+      "line": "What the law requires you to carry, and how to use it."
+    },
+    {
+      "slug": "communications",
+      "title": "Radio",
+      "order": 3,
+      "art": null,
+      "line": "Calling for help and talking to other boats."
+    },
+    {
+      "slug": "skills",
+      "title": "Boat handling",
+      "order": 4,
+      "art": null,
+      "line": "Practical knots and terms every boater should know."
+    }
   ],
   "paths": [
-    { "id": "boat-virginia", "title": "Virginia boater education", "line": "The topics a NASBLA-approved Virginia course covers (study aid only; this does not issue a certificate).", "courses": ["buoyage", "navrules", "safety-equipment", "radio-vhf", "knots"] }
+    {
+      "id": "boat-virginia",
+      "title": "Virginia boater education",
+      "line": "The topics a NASBLA-approved Virginia course covers (study aid only; this does not issue a certificate).",
+      "courses": [
+        "buoyage",
+        "navrules",
+        "safety-equipment",
+        "radio-vhf",
+        "knots"
+      ]
+    }
   ],
   "courses": [
     {
-      "id": "buoyage", "title": "Aids to navigation: buoys and daymarks", "section": "curriculum", "status": "building", "group": "navigation",
+      "id": "buoyage",
+      "title": "Aids to navigation: buoys and daymarks",
+      "section": "curriculum",
+      "status": "building",
+      "group": "navigation",
       "summary": "Read the U.S. lateral buoyage system: color, shape, number and light tell you which side to keep a mark on.",
       "notes": "",
-      "cover": ["Green vs. red, can vs. nun", "\"Red, right, returning\"", "Odd vs. even numbering", "Preferred channel, safe water, isolated danger and special marks", "Lighted buoys"],
-      "related": ["navrules"], "sources": ["33 CFR Part 62", "USCG \"What You Need to Know About the Markers on the Water\""], "art": false
+      "cover": [
+        "Green vs. red, can vs. nun",
+        "\"Red, right, returning\"",
+        "Odd vs. even numbering",
+        "Preferred channel, safe water, isolated danger and special marks",
+        "Lighted buoys"
+      ],
+      "related": [
+        "navrules"
+      ],
+      "sources": [
+        "33 CFR Part 62",
+        "USCG \"What You Need to Know About the Markers on the Water\""
+      ],
+      "art": true
     },
     {
-      "id": "navrules", "title": "Navigation rules: who gives way", "section": "curriculum", "status": "building", "group": "navigation",
+      "id": "navrules",
+      "title": "Navigation rules: who gives way",
+      "section": "curriculum",
+      "status": "building",
+      "group": "navigation",
       "summary": "Give-way vs. stand-on, meeting, crossing and overtaking, sound signals, the lookout and narrow-channel duties, restricted visibility, and basic lights.",
       "notes": "",
-      "cover": ["Give-way and stand-on vessels", "Meeting, crossing, overtaking", "Sound signal meanings", "The danger signal", "Fog signals and restricted visibility", "Lookout and narrow-channel duties", "Sailing and anchor lights"],
-      "related": ["buoyage"], "requires": ["buoyage"], "sources": ["33 CFR Part 83 (Inland Navigation Rules), Rules 5, 9, 13-19, 25, 30, 34 and 35"], "art": false
+      "cover": [
+        "Give-way and stand-on vessels",
+        "Meeting, crossing, overtaking",
+        "Sound signal meanings",
+        "The danger signal",
+        "Fog signals and restricted visibility",
+        "Lookout and narrow-channel duties",
+        "Sailing and anchor lights"
+      ],
+      "related": [
+        "buoyage"
+      ],
+      "requires": [
+        "buoyage"
+      ],
+      "sources": [
+        "33 CFR Part 83 (Inland Navigation Rules), Rules 5, 9, 13-19, 25, 30, 34 and 35"
+      ],
+      "art": true
     },
     {
-      "id": "safety-equipment", "title": "Required safety equipment", "section": "curriculum", "status": "building", "group": "safety",
+      "id": "safety-equipment",
+      "title": "Required safety equipment",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
       "summary": "PFDs by type, fire extinguishers by boat length, visual distress signals, navigation lights by vessel size, the engine cut-off switch, and boating under the influence.",
       "notes": "",
-      "cover": ["PFD types and when a throwable is also required", "Fire extinguisher classes by boat length", "Visual distress signals, day and night", "Navigation lights and sound signals by vessel size", "The engine cut-off switch (ECOS) link", "Boating under the influence (BUI)"],
-      "related": ["buoyage"], "sources": ["USCG \"A Boater's Guide to the Federal Requirements for Recreational Boats\"", "33 CFR Part 175", "46 CFR Part 25", "33 CFR Part 83 (Rules 23 and 33)", "46 U.S.C. 4312 (ECOS)", "33 CFR 95.020, 46 U.S.C. 2302(c) (BUI)"], "art": false
+      "cover": [
+        "PFD types and when a throwable is also required",
+        "Fire extinguisher classes by boat length",
+        "Visual distress signals, day and night",
+        "Navigation lights and sound signals by vessel size",
+        "The engine cut-off switch (ECOS) link",
+        "Boating under the influence (BUI)"
+      ],
+      "related": [
+        "buoyage"
+      ],
+      "sources": [
+        "USCG \"A Boater's Guide to the Federal Requirements for Recreational Boats\"",
+        "33 CFR Part 175",
+        "46 CFR Part 25",
+        "33 CFR Part 83 (Rules 23 and 33)",
+        "46 U.S.C. 4312 (ECOS)",
+        "33 CFR 95.020, 46 U.S.C. 2302(c) (BUI)"
+      ],
+      "art": true
     },
     {
-      "id": "radio-vhf", "title": "VHF radio and the distress call", "section": "curriculum", "status": "building", "group": "communications",
+      "id": "radio-vhf",
+      "title": "VHF radio and the distress call",
+      "section": "curriculum",
+      "status": "building",
+      "group": "communications",
       "summary": "Channel 16 and 70, hailing/working channels, radio-check etiquette, calling another boat, and the Mayday/Pan-Pan/Securite formats and DSC.",
       "notes": "",
-      "cover": ["Channel 16, 70 and 9", "Radio-check etiquette", "Calling another vessel and switching channels", "Mayday, Pan-Pan and Securite", "The Mayday format", "DSC and the distress button"],
-      "related": ["safety-equipment"], "sources": ["47 CFR Part 80 (Stations in the Maritime Services)", "USCG/BoatUS Foundation: Calling for Help"], "art": false
+      "cover": [
+        "Channel 16, 70 and 9",
+        "Radio-check etiquette",
+        "Calling another vessel and switching channels",
+        "Mayday, Pan-Pan and Securite",
+        "The Mayday format",
+        "DSC and the distress button"
+      ],
+      "related": [
+        "safety-equipment"
+      ],
+      "sources": [
+        "47 CFR Part 80 (Stations in the Maritime Services)",
+        "USCG/BoatUS Foundation: Calling for Help"
+      ],
+      "art": true
     },
     {
-      "id": "knots", "title": "Boat handling and knots", "section": "curriculum", "status": "building", "group": "skills",
+      "id": "knots",
+      "title": "Boat handling and knots",
+      "section": "curriculum",
+      "status": "building",
+      "group": "skills",
       "summary": "Cleat hitch, bowline, clove hitch and round turn and two half hitches, docking and anchoring basics, the float plan, and weather judgment.",
       "notes": "",
-      "cover": ["Cleat hitch, bowline, clove hitch, round turn and two half hitches", "Fenders, dock lines and approach", "Anchor scope and setting the anchor", "The float plan", "Checking the weather"],
-      "related": [], "sources": ["USCG Auxiliary boating skills material", "USCG: A Boater's Guide to the Federal Requirements for Recreational Boats"], "art": false
+      "cover": [
+        "Cleat hitch, bowline, clove hitch, round turn and two half hitches",
+        "Fenders, dock lines and approach",
+        "Anchor scope and setting the anchor",
+        "The float plan",
+        "Checking the weather"
+      ],
+      "related": [],
+      "sources": [
+        "USCG Auxiliary boating skills material",
+        "USCG: A Boater's Guide to the Federal Requirements for Recreational Boats"
+      ],
+      "art": true
     }
   ]
 }
