@@ -29,11 +29,11 @@
       "related": ["buoyage"], "requires": ["buoyage"], "sources": ["33 CFR Part 83 (Inland Navigation Rules), Rules 13-17 and 34"], "art": false
     },
     {
-      "id": "safety-equipment", "title": "Required safety equipment", "section": "curriculum", "status": "planned", "group": "safety",
+      "id": "safety-equipment", "title": "Required safety equipment", "section": "curriculum", "status": "building", "group": "safety",
       "summary": "PFDs by type, fire extinguishers by boat length, visual distress signals, and navigation lights by vessel size.",
-      "notes": "Planned: wearable PFD types I/II/III/V plus a throwable Type IV; fire extinguisher classes (B-1/B-2) by boat length; day and night visual distress signals for boats 16 ft and over; sidelights, sternlight and masthead light by vessel length and type.",
-      "cover": ["PFD types and when a throwable is also required", "Fire extinguisher classes by boat length", "Visual distress signals, day and night", "Navigation lights by vessel size"],
-      "related": ["buoyage"], "sources": ["USCG \"A Boater's Guide to the Federal Requirements for Recreational Boats\"", "33 CFR Part 175", "46 CFR Part 25"], "art": false
+      "notes": "",
+      "cover": ["PFD types and when a throwable is also required", "Fire extinguisher classes by boat length", "Visual distress signals, day and night", "Navigation lights and sound signals by vessel size"],
+      "related": ["buoyage"], "sources": ["USCG \"A Boater's Guide to the Federal Requirements for Recreational Boats\"", "33 CFR Part 175", "46 CFR Part 25", "33 CFR Part 83 (Rules 23 and 33)"], "art": false
     },
     {
       "id": "radio-vhf", "title": "VHF radio and the distress call", "section": "curriculum", "status": "planned", "group": "communications",
