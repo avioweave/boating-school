@@ -48,18 +48,82 @@ against the current (fetched live, Dec 2026) eCFR text, not memory:
    <https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf> —
    plain-language framing used for the course's own wording (equipment must be in good condition, the right size,
    and Coast Guard-approved).
+5. **46 U.S.C. 4312 — Engine cut-off switches**, <https://uscode.house.gov/us/usc/t46/s4312/>: an individual
+   operating a covered recreational vessel must use the engine cut-off switch (ECOS) link while operating on
+   plane or above displacement speed. Added Dec. 2026 as part of a gap check against a real boater-safety course
+   (it is commonly tested and was a real missing legal requirement).
+6. **Boating under the influence (BUI)**: [33 CFR 95.020](https://www.ecfr.gov/current/title-33/section-95.020)
+   sets the federal BAC standard (0.08% for a recreational vessel operator, or any level with visible
+   impairment); [46 U.S.C. 2302(c)](https://uscode.house.gov/view.xhtml?req=(title:46%20section:2302%20edition:prelim))
+   sets the federal civil/criminal penalties. Also added Dec. 2026 in the same gap check.
+
+## Navigation rules
+
+Course 4 of AvioWeave Boating School. Facts in `packs/boating/courses/navrules/index.js` are checked against
+the current (fetched live, Dec 2026) eCFR text, not memory:
+
+1. **33 CFR Part 83 — Navigation Rules** (U.S. Inland Navigation Rules, "Rules of the Road"):
+   - [§ 83.05 Look-out (Rule 5)](https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-B/subject-group-ECFRc711a0393c57020/section-83.05) —
+     every vessel maintains a proper lookout by sight and hearing, and by all available means, at all times.
+   - [§ 83.09 Narrow channels (Rule 9)](https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-B/subject-group-ECFRc711a0393c57020/section-83.09) —
+     keep as near the outer limit of the channel on your own starboard side as safe and practicable.
+   - [§ 83.13 Overtaking (Rule 13)](https://ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-B/subject-group-ECFR201c8b6bfd729a0) —
+     the overtaking vessel (more than 22.5° abaft the other's beam) is always give-way.
+   - § 83.14 Head-on (Rule 14) — both vessels alter course to starboard, pass port-to-port.
+   - § 83.15 Crossing (Rule 15) — the vessel with the other on her starboard side is give-way.
+   - § 83.16, 83.17 Give-way/stand-on duties (Rules 16, 17).
+   - [§ 83.19 Conduct in restricted visibility (Rule 19)](https://www.ecfr.gov/current/title-33/section-83.19) —
+     safe speed for the conditions, vessels not in sight of one another.
+   - [§ 83.25 Sailing vessels underway (Rule 25)](https://ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-C/section-83.25) —
+     sidelights and a sternlight, never a masthead light.
+   - [§ 83.30 Anchored vessels (Rule 30)](https://ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-C/section-83.30) —
+     all-round white light forward and aft (one alone under 50 m).
+   - [§ 83.34 Maneuvering and warning signals (Rule 34)](https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-D/section-83.34) —
+     1/2/3 short blasts meeting-or-crossing and overtaking, the 5-short-blast danger signal.
+   - [§ 83.35 Sound signals in restricted visibility (Rule 35)](https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83/subpart-D/section-83.35) —
+     1 prolonged (making way), 2 prolonged (stopped), 1 prolonged + 2 short (sailing/fishing/towing/restricted).
+2. **USCG Navigation Center, Navigation Rules Amalgamated** (public, plain-language cross-reference used to check
+   wording): <https://navcen.uscg.gov/navigation-rules-amalgamated>.
+
+## VHF radio and the distress call
+
+Course 5 of AvioWeave Boating School. Facts in `packs/boating/courses/radio-vhf/index.js` are checked against
+the current (fetched live, Dec 2026) eCFR text and USCG/BoatUS Foundation public guidance, not memory:
+
+1. **47 CFR Part 80 — Stations in the Maritime Services**:
+   - [47 CFR 80.148](https://www.ecfr.gov/current/title-47/part-80) — the VHF channel table: Channel 16
+     (156.800 MHz, distress/safety/calling), Channel 9 (156.450 MHz, an alternate hailing channel), Channel 70
+     (156.525 MHz, digital selective calling only).
+   - [47 CFR 80.1085(a)(1)(i)](https://www.ecfr.gov/current/title-47/section-80.1085) — a ship VHF DSC
+     installation initiates distress alerts on Channel 70.
+   - [47 CFR 80.103(b)](https://www.ecfr.gov/current/title-47/part-80) — DSC coast and ship stations must use
+     an assigned Maritime Mobile Service Identity (MMSI).
+2. **USCG / BoatUS Foundation, "Calling for Help"** (public marine-radio procedure):
+   <https://boatus.org/boating-safety/marine-communication/calling-for-help> — Channel 16 and 9 etiquette,
+   moving to a working channel, the Mayday/Pan-Pan/Securite distinction and call format, the DSC distress
+   button, and that a false distress call is unlawful.
+
+## Boat handling and knots
+
+Course 6 of AvioWeave Boating School. Facts in `packs/boating/courses/knots/index.js` are checked against:
+
+1. **U.S. Coast Guard Auxiliary, public boating-knots material**:
+   <https://wow.uscgaux.info/content.php?category=boating-knots&unit=070-08-04> and
+   <https://wow.uscgaux.info/content.php?category=lets-knot-worry&unit=082-12-08> — the cleat hitch, bowline,
+   clove hitch and round turn and two half hitches, and the "line, not rope" terminology.
+2. **USCG, "A Boater's Guide to the Federal Requirements for Recreational Boats"** (Nov. 2023 revision) —
+   the float plan and the pre-departure weather check, same source already used for Course 2.
+3. **Scouting America, Small-Boat Sailing merit badge pamphlet** (public):
+   <https://filestore.scouting.org/filestore/Merit_Badge_ReqandRes/Pamphlets/Small%20Boat%20Sailing.pdf> —
+   plain-language knot descriptions and the float-plan concept, used to check the course's own wording.
+4. Docking (fenders, dock lines, approach), anchoring (scope, setting the anchor) and basic weather judgment
+   follow widely-taught recreational-boating practice consistent with the sources above; no single regulation
+   number applies to these (they are seamanship practice, not a CFR requirement).
 
 ## Other catalog topics (planned, not yet built)
 
-- **Navigation rules** (give-way/stand-on, meeting/crossing/overtaking, sound signals): 33 CFR Part 83 (U.S. Inland
-  Navigation Rules), Rules 13-17 (meeting, crossing, overtaking, give-way and stand-on duties) and Rule 34
-  (maneuvering and warning signals) — see the USCG Navigation Center's amalgamated rules,
-  <https://navcen.uscg.gov/navigation-rules-amalgamated>, and the BoatUS Foundation's plain-language study guide,
-  <https://boatus.org/study-guide/navigation-maneuvering/rules-of-the-road/>.
-- **VHF radio and the distress call**: Channel 16 as the hailing/distress channel and the Mayday format follow USCG
-  boating-safety guidance and the FCC's Vessel Bridge-to-Bridge Radiotelephone Act material; not yet checked against
-  a primary source line by line (flagged in the catalog as "planned" for that reason).
-- **Knots and line-handling terms**: planned; not yet sourced.
+None remaining: all five curriculum courses (buoyage, navigation rules, required safety equipment, VHF radio,
+and boat handling and knots) are built and released as of this writing.
 
 ## Virginia's boater education requirement
 

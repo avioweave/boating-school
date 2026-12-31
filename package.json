@@ -1,7 +1,7 @@
 {
   "name": "@avioweave/boating-school",
   "version": "0.1.0",
-  "description": "AvioWeave Boating School. A browser boating-safety trainer: aids to navigation (buoys and daymarks), with navigation rules, required equipment and VHF radio on the way. Part of the AvioWeave family.",
+  "description": "AvioWeave Boating School. A browser boating-safety trainer: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, and boat handling and knots. Part of the AvioWeave family.",
   "type": "module",
   "files": [
     "src/",

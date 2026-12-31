@@ -52,7 +52,8 @@ async function main() {
 
   const suiteFiles = [];
   if (mode === 'course' || mode === 'all' || mode === 'live') {
-    const courseIds = ids.length ? ids : (mode === 'all' ? ['buoyage'] : []);
+    const { COURSES } = await import(pathToFileURL(join(REPO, 'packs/boating/courses/index.js')).href);
+    const courseIds = ids.length ? ids : (mode === 'all' ? COURSES.map((c) => c.id) : []);
     for (const id of courseIds) {
       const dir = join(REPO, 'packs/boating/courses', id);
       try { for (const n of readdirSync(dir)) if (n.endsWith('.browser.mjs')) suiteFiles.push(join(dir, n)); } catch { /* none */ }

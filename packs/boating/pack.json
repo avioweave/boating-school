@@ -8,7 +8,7 @@
     "product": "Boating School"
   },
   "tagline": "Free study for recreational boaters, right in your browser: pick a topic and drill it until it sticks.",
-  "description": "Free, interactive study for recreational boaters in your browser: aids to navigation (buoys and daymarks) and required safety equipment now, with navigation rules and VHF radio calls on the way.",
+  "description": "Free, interactive study for recreational boaters in your browser: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, and boat handling and knots.",
   "palette": {
     "--bg": "#071b24",
     "--panel": "#0d2a36",
@@ -30,7 +30,7 @@
   },
   "about": [
     "A study aid for recreational boaters, built on the same drill engine as AvioWeave Ground School (flight training): pick a topic and it teaches each new idea before testing it, then keeps bringing back whatever you still miss.",
-    "Sources are public-domain U.S. Coast Guard material and Virginia's boating education requirement. Course 1, aids to navigation, is the first complete, playable course; the rest of the catalog lists the planned topics. This is a study aid, not a substitute for a NASBLA-approved boating safety course where one is legally required."
+    "Sources are public-domain U.S. Coast Guard, FCC and eCFR material (see docs/SOURCES.md for every course). All five curriculum courses are complete and playable: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, and boat handling and knots. This is a study aid, not a substitute for a NASBLA-approved boating safety course where one is legally required."
   ],
   "credits": [
     {

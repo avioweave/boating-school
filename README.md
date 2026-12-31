@@ -7,17 +7,16 @@
 
 A boating-safety trainer that runs in your browser, built on the same drill engine as
 [AvioWeave Ground School](https://github.com/avioweave/ground-school) (flight training). Each course drills one
-piece of boater know-how until it sticks. Course 1, **Aids to navigation: buoys and daymarks**, is a complete,
-playable course on the U.S. lateral buoyage system (color, shape, number and light). The rest of the catalog
-(navigation rules, required safety equipment, VHF radio and the distress call, knots) is listed as planned, the
-way Ground School lists "Coming soon" courses.
+piece of boater know-how until it sticks. All five curriculum courses are complete, playable, and fact-checked
+against primary sources: aids to navigation (buoys and daymarks), navigation rules (who gives way), required
+safety equipment, VHF radio and the distress call, and boat handling and knots.
 
 Live: https://avioweave.github.io/boating-school/ (once Pages is enabled for this repo)
 
 The site opens on a catalog of every course: released courses show a one-line description and how many items
-you have mastered and open with a click; planned courses show as **Coming soon** cards. This is a study aid, not
-a NASBLA-approved boating safety course — see [docs/SOURCES.md](docs/SOURCES.md), including Virginia's own
-boater-education requirement, which this site does not satisfy.
+you have mastered and open with a click. This is a study aid, not a NASBLA-approved boating safety course — see
+[docs/SOURCES.md](docs/SOURCES.md), including Virginia's own boater-education requirement, which this site does
+not satisfy.
 
 ## Why this repo exists
 
@@ -34,29 +33,27 @@ engine into its own package that both Ground School and this site depend on. Unt
 or feature added to one engine copy has to be ported to the other by hand. See "Files duplicated from Ground
 School" below for exactly what that means in practice.
 
-## Course 1: Aids to navigation (buoys and daymarks)
+## Courses
 
-The U.S. lateral buoyage system (IALA Region B), from 33 CFR Part 62 and the U.S. Coast Guard's public booklet
-"What You Need to Know About the Markers on the Water" (see [docs/SOURCES.md](docs/SOURCES.md)):
+1. **Aids to navigation (buoys and daymarks)** — the U.S. lateral buoyage system (IALA Region B), from 33 CFR
+   Part 62 and the U.S. Coast Guard's public booklet "What You Need to Know About the Markers on the Water" (see
+   [docs/SOURCES.md](docs/SOURCES.md)): green can/lighted marks on the port hand with odd numbers, red nun/lighted
+   marks on the starboard hand with even numbers ("red, right, returning"), and preferred channel, safe water,
+   isolated danger and special marks.
+2. **Navigation rules: who gives way** — the U.S. Inland Navigation Rules (33 CFR Part 83): give-way and
+   stand-on duties, meeting/crossing/overtaking, sound signals (1/2/3 short blasts, the 5-blast danger signal),
+   fog signals in restricted visibility, the lookout and narrow-channel duties, and the lights a sailing or
+   anchored vessel shows.
+3. **Required safety equipment**  —  PFDs by type, fire extinguishers by boat length, visual distress signals,
+   and navigation lights and sound signals by vessel size (33 CFR Part 175, 46 CFR Part 25, 33 CFR Part 83).
+4. **VHF radio and the distress call**  —  Channel 16, 9 and 70, radio-check etiquette, hailing and working
+   channels, the Mayday/Pan-Pan/Securite call formats, and digital selective calling (DSC) basics (47 CFR Part 80).
+5. **Boat handling and knots** — the cleat hitch, bowline, clove hitch and round turn and two half hitches;
+   docking and anchoring basics; the float plan; and basic weather judgment.
 
-- Green can and lighted buoys mark the **port-hand** (left) side of a channel, entering from open water, with
-  **odd** numbers.
-- Red nun and lighted buoys mark the **starboard-hand** (right) side, with **even** numbers — "**red, right,
-  returning**."
-- Preferred channel marks (red/green bands), safe water marks (red/white stripes, a red sphere topmark),
-  isolated danger marks (black with red bands, two black spheres) and special marks (solid yellow).
-
-Every new mark is taught on an intro card before it is ever tested; there is no clock; "?" reveals the answer and
-counts as learning, not a miss; a round ends on a break card; progress is saved per browser and can be exported.
-
-## Catalog (planned topics)
-
-- **Navigation rules: who gives way** — give-way vs. stand-on vessels, meeting/crossing/overtaking, and the sound
-  signals that go with them (33 CFR Part 83, Rules 13-17 and 34).
-- **Required safety equipment** — PFDs by type, fire extinguishers by boat length, visual distress signals,
-  navigation lights by vessel size (33 CFR Part 175, 46 CFR Part 25).
-- **VHF radio and the distress call** — Channel 16, calling another boat, and the Mayday format.
-- **Knots and line-handling terms** — vocabulary plus the cleat hitch, bowline and clove hitch.
+Every new mark, rule or skill is taught on an intro card before it is ever tested; there is no clock; "?" reveals
+the answer and counts as learning, not a miss; a round ends on a break card; progress is saved per browser and
+can be exported.
 
 ## Roadmap (Lewis's bigger vision, not built yet)
 

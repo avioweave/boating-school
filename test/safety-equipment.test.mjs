@@ -43,9 +43,14 @@ test('facts: sound signals and navigation lights (33 CFR 83.33, 83.23)', () => {
   assert.match(by('lights-standard').fact, /masthead light/);
 });
 
+test('facts: engine cut-off switch and boating under the influence (46 U.S.C. 4312, 33 CFR 95.020)', () => {
+  assert.match(by('ecos').fact, /engine cut-off switch link/);
+  assert.match(by('bui').fact, /0\.08%/);
+});
+
 test('the course module: required fields, unique item ids, an intro and grid label for every item', () => {
   assert.equal(course.id, 'safety-equipment');
-  assert.ok(course.title && course.summary && course.items.length >= 8);
+  assert.ok(course.title && course.summary && course.items.length >= 10);
   const ids = course.items.map((i) => i.id);
   assert.equal(new Set(ids).size, ids.length, 'unique item ids');
   for (const item of course.items) {

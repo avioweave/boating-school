@@ -52,7 +52,13 @@ export const ITEMS = [
     text: 'A power-driven vessel under 12 meters may, in place of the standard set, show one all-round white light plus sidelights (red to port, green to starboard). (33 CFR 83.23(d), Rule 23(d))' },
   { id: 'lights-standard', label: 'Navigation lights, standard set', short: 'L2', group: 'lights', icon: 'lights', range: { min: 12, max: 100, unit: 'm' },
     fact: 'A masthead light forward, sidelights, and a sternlight',
-    text: 'Underway, a power-driven vessel shows a masthead light forward, sidelights, and a sternlight. A second, higher masthead light abaft is required only at 50 meters or more. (33 CFR 83.23(a), Rule 23(a))' }
+    text: 'Underway, a power-driven vessel shows a masthead light forward, sidelights, and a sternlight. A second, higher masthead light abaft is required only at 50 meters or more. (33 CFR 83.23(a), Rule 23(a))' },
+  { id: 'ecos', label: 'Engine cut-off switch (ECOS) link', short: 'EC', group: 'legal', icon: 'ecos',
+    fact: 'Wear the engine cut-off switch link while operating on plane or above displacement speed, so the engine stops if you are thrown from the helm',
+    text: 'Most boats under 26 feet built with an engine cut-off switch (ECOS) must have one installed, and the operator must wear its link (or wireless equivalent) while operating on plane or above displacement speed, unless the helm is in an enclosed cabin or the boat has no ECOS and isn\u2019t required to. (46 U.S.C. 4312)' },
+  { id: 'bui', label: 'Boating under the influence (BUI)', short: 'BU', group: 'legal', icon: 'bui',
+    fact: 'Illegal at a blood alcohol concentration of 0.08% or more for a recreational boat, or at any level with visible impairment',
+    text: 'Operating a recreational vessel is boating under the influence at a blood alcohol concentration of 0.08% or more, the same federal standard that applies to driving. An operator can also be cited at any BAC if alcohol or drugs visibly affect their speech, movement or behavior. It is a federal and state offense, with civil and criminal penalties. (33 CFR 95.020, 46 U.S.C. 2302(c))' }
 ];
 const BY_ID = new Map(ITEMS.map((i) => [i.id, i]));
 const GROUPS = [...new Set(ITEMS.map((i) => i.group))];
@@ -162,6 +168,17 @@ function drawIcon(svg, icon, cx, cy) {
       svg.append(el('circle', { cx: cx + 14, cy: cy - 2, r: 5, fill: '#1f9e4e' }));
       svg.append(el('circle', { cx, cy: cy - 14, r: 5, fill: '#f4f4f4' }));
       break;
+    case 'ecos':
+      svg.append(el('circle', { cx, cy, r: 16, fill: '#d7263d' }));
+      svg.append(el('circle', { cx, cy, r: 9, fill: '#113848' }));
+      svg.append(el('line', { x1: cx, y1: cy + 16, x2: cx, y2: cy + 34, stroke: '#cfd8dc', 'stroke-width': 3, 'stroke-dasharray': '3 3' }));
+      svg.append(el('circle', { cx, cy: cy + 36, r: 4, fill: '#cfd8dc' }));
+      break;
+    case 'bui':
+      svg.append(el('rect', { x: cx - 8, y: cy - 24, width: 16, height: 32, rx: 4, fill: '#cfd8dc' }));
+      svg.append(el('path', { d: `M${cx - 8},${cy - 10} a8,8 0 0 0 16,0`, fill: 'none', stroke: '#8a5a2b', 'stroke-width': 2 }));
+      svg.append(el('line', { x1: cx - 20, y1: cy + 14, x2: cx + 20, y2: cy + 14, stroke: '#d7263d', 'stroke-width': 4 }));
+      break;
   }
 }
 
@@ -193,7 +210,7 @@ export default {
   id: 'safety-equipment',
   kind: 'visual',
   title: 'Required safety equipment',
-  summary: 'PFDs by type and boat length, fire extinguishers, visual distress signals, sound-producing devices and navigation lights.',
+  summary: 'PFDs by type and boat length, fire extinguishers, visual distress signals, sound-producing devices, navigation lights, the engine cut-off switch, and boating under the influence.',
   items: ITEMS,
   pools: { all: ITEMS.map((i) => i.id) },
   startSet: { all: 3 },
@@ -211,6 +228,8 @@ export default {
     { title: '33 CFR Part 175 \u2014 Equipment Requirements (Subchapter S, Boating Safety)', url: 'https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175' },
     { title: '46 CFR 25.30-20 \u2014 Fire extinguishing equipment required', url: 'https://www.ecfr.gov/current/title-46/section-25.30-20' },
     { title: '33 CFR Part 83 \u2014 Navigation Rules (Rule 23: lights; Rule 33: sound signals)', url: 'https://www.ecfr.gov/current/title-33/part-83' },
-    { title: 'USCG: A Boater\u2019s Guide to the Federal Requirements for Recreational Boats', url: 'https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf' }
+    { title: 'USCG: A Boater\u2019s Guide to the Federal Requirements for Recreational Boats', url: 'https://www.uscgboating.org/assets/1/AssetManager/Boaters-Guide-to-Federal-Requirements-for-Receational-Boats-20231108.pdf' },
+    { title: '46 U.S.C. 4312 \u2014 Engine cut-off switches', url: 'https://uscode.house.gov/us/usc/t46/s4312/' },
+    { title: '33 CFR 95.020, 46 U.S.C. 2302(c) \u2014 Boating under the influence', url: 'https://www.ecfr.gov/current/title-33/section-95.020' }
   ]
 };
