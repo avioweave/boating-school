@@ -19,7 +19,11 @@
     "test:course": "node scripts/test.mjs course",
     "test:framework": "node scripts/test.mjs framework",
     "test:all": "node scripts/test.mjs all",
-    "test:live": "node scripts/test.mjs live --base https://avioweave.github.io/boating-school/"
+    "test:live": "node scripts/test.mjs live --base https://avioweave.github.io/boating-school/",
+    "sync-credentials": "node scripts/sync-credentials.mjs"
+  },
+  "devDependencies": {
+    "@avioweave/credentials": "github:avioweave/credentials#v0.1.0"
   },
   "keywords": [
     "avioweave",

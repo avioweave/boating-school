@@ -49,7 +49,7 @@ function artNode(card, sizes) {
 
 const CARD_SIZES = '(max-width: 580px) calc(100vw - 32px), (max-width: 920px) calc(50vw - 30px), (max-width: 1240px) calc(33vw - 30px), 360px';
 
-function catalogCard(card, progressFor) {
+function catalogCard(card, progressFor, satisfiedFor) {
   const li = el('li');
   li.dataset.status = card.status;
   const art = el('article', 'course-card cat-card' + (card.status === 'released' ? '' : ' dim') + (card.status === 'bonus' ? ' is-bonus' : ''));
@@ -70,6 +70,11 @@ function catalogCard(card, progressFor) {
   notes.setAttribute('aria-label', `Notes: ${card.title}`);
   foot.append(notes);
   body.append(h, line);
+  // Cross-school credit: a completion recognized from another school's catalog "satisfiedBy"
+  // entry (see the credentials package). Shown before the progress bar, since it means the
+  // learner does not need to start this course's own progress at all.
+  const satisfied = satisfiedFor ? satisfiedFor(card.id) : null;
+  if (satisfied) body.append(el('p', 'cat-satisfied', `Already covered via ${satisfied.label}`));
   // Released courses: a slim progress bar and the stage (a checkmark when mastered).
   if (card.status === 'released' && progressFor) body.append(progressBar(progressFor(card.id), { slim: true }));
   body.append(foot);
@@ -165,7 +170,7 @@ function bonusBanner(text) {
  * No group: the group cards (or, with a status filter, matching courses from every group).
  * A group: its courses, filtered.
  */
-export function renderCatalog(root, courses, { filter = 'all', group = null, onFilter, progressFor = null }) {
+export function renderCatalog(root, courses, { filter = 'all', group = null, onFilter, progressFor = null, satisfiedFor = null }) {
   root.innerHTML = '';
   const groups = catalogGroups(courses);
   const all = groups.flatMap((g) => g.cards);
@@ -191,7 +196,7 @@ export function renderCatalog(root, courses, { filter = 'all', group = null, onF
   if (g) {
     const ul = el('ul', 'course-cards cat-cards');
     ul.setAttribute('aria-label', g.title);
-    for (const c of [...g.cards].sort(byStatus)) if (filter === 'all' || c.status === filter) ul.append(catalogCard(c, progressFor));
+    for (const c of [...g.cards].sort(byStatus)) if (filter === 'all' || c.status === filter) ul.append(catalogCard(c, progressFor, satisfiedFor));
     root.append(ul);
     return;
   }
@@ -229,7 +234,7 @@ export function renderCatalog(root, courses, { filter = 'all', group = null, onF
     sec.append(h2);
     if (x.fiction) sec.append(bonusBanner(text('bonusBanner')));
     const ul = el('ul', 'course-cards cat-cards');
-    for (const c of cards) ul.append(catalogCard(c, progressFor));
+    for (const c of cards) ul.append(catalogCard(c, progressFor, satisfiedFor));
     sec.append(ul);
     root.append(sec);
   }

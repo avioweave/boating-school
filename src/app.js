@@ -1,13 +1,14 @@
 // The page: wires the course, scheduler, player and storage to the UI.
 // Topic-free: the training pack (packs/index.json -> pack.json) names the
 // site title, brand, colors, catalog, course registry, art and voices.
-import { setCatalog, catalog, landingSections, text } from './catalog-data.js';
+import { setCatalog, catalog, landingSections, text, satisfiedByOf } from './catalog-data.js';
 import { catalogRoute, renderCatalog, renderNotes } from './catalog-view.js';
 import { progressRoute, renderProgress, progressBar, makeProgressFor, PROGRESS_HASH } from './progress-view.js';
 import { loadPack, paletteEntries, siteName, pageTitle } from './pack.js';
 import { ROUND_SIZES, roundSize, roundLabel, newRound, noteIntro, noteAnswer, noteMilestones, roundDone, roundSummary,
   caughtUp, comeBackText, milestones } from './session.js';
 import { courseProgress } from './progress.js';
+import { recordCompletion, isCompletedAnywhere } from './credit-bridge.js';
 import { score } from './scorer.js';
 import { review, newCard, settingsForDifficulty, BOXES, introduce, learn } from './scheduler.js';
 import { ClipPlayer, browserVoices, speakWithBrowser, playTick } from './audio.js';
@@ -239,8 +240,18 @@ const PAGE_VIEWS = ['landing', 'catalog', 'notes', 'progress'];
 
 const progressFor = () => makeProgressFor(COURSES, state.allCards, state.settings.completed);
 
+// Cross-school credit: for a released course whose catalog entry lists "satisfiedBy"
+// equivalents, the first one already completed on another school's page sharing this same
+// origin's storage (see the vendored credentials helper's README for the full protocol).
+// Returns the record (with its label) or null, straight from the catalog's own data - no
+// other repo's name is known here.
+const satisfiedFor = (id) => {
+  const list = satisfiedByOf(id);
+  return list.length ? isCompletedAnywhere(list) : null;
+};
+
 function drawCatalog() {
-  renderCatalog($('catalog-view'), COURSES, { filter: catalogFilter, group: catalogGroup, progressFor: progressFor(), onFilter: (f) => {
+  renderCatalog($('catalog-view'), COURSES, { filter: catalogFilter, group: catalogGroup, progressFor: progressFor(), satisfiedFor, onFilter: (f) => {
     catalogFilter = f;
     drawCatalog();
     $('catalog-view').querySelector(`[data-filter="${f}"]`)?.focus({ preventScroll: true });
@@ -1296,7 +1307,16 @@ function finish(result, given, { timedOut = false } = {}) {
   if (state.streak > (state.settings.best || 0)) state.settings.best = state.streak;
   state.round = noteAnswer(state.round, { items: p.items, correct: result.correct, learning, before: boxesBefore });
   const after = snapshot();
-  if (after.stage === 'mastered' && !state.settings.completed[state.course.id]) state.settings.completed[state.course.id] = now;
+  if (after.stage === 'mastered' && !state.settings.completed[state.course.id]) {
+    state.settings.completed[state.course.id] = now;
+    // Cross-school credit: record this course's completion under the shared-origin storage
+    // namespace so another school's page on the same published origin can recognize it via
+    // the credit bridge's getCompletion()/isCompletedAnywhere(), with no coordination code here.
+    // The repo name comes from the pack manifest, not a literal here - the engine still knows
+    // no topic.
+    const schoolRepo = pack.credentials?.schoolRepo;
+    if (schoolRepo) { try { recordCompletion(schoolRepo, state.course.id, { score: 1, completedAt: now }); } catch (err) { console.error(err); } }
+  }
   const notes = milestones(before, after);
   state.round = noteMilestones(state.round, notes);
   renderStats();

@@ -126,6 +126,28 @@ Ground School's. Until then, a fix made in one repo's copy should be ported to t
 See [docs/BUILD-YOUR-OWN.md](docs/BUILD-YOUR-OWN.md) (copied from Ground School, lightly adapted for this repo's
 pack ids). `packs/boating/` is this pack; `templates/starter-pack/` is the tiny example pack to copy for a new one.
 
+## Cross-school credit (`@avioweave/credentials`)
+
+This repo is both a producer and a consumer of [`avioweave/credentials`](https://github.com/avioweave/credentials),
+the cross-school course-credit protocol: a frozen `localStorage` namespace every AvioWeave school's published
+`avioweave.github.io/<school>/` page already shares (same browser origin, different path).
+
+- **Producer:** the moment a course here first reaches the `mastered` stage, `src/app.js` calls
+  `recordCompletion(schoolRepo, courseId, { score, completedAt })` (via `src/credit-bridge.js`, which re-exports the
+  vendored module at `vendor/avioweave-credentials/`). `schoolRepo` comes from `packs/boating/pack.json`'s
+  `credentials.schoolRepo` field (`"boating-school"`), never a literal in the engine — the engine stays pack-neutral.
+- **Consumer:** `packs/boating/catalog.json`'s `radio-vhf` course (VHF radio and the distress call) declares a real
+  `satisfiedBy` entry pointing at `avioweave/ground-school`'s `distress` course (Mayday & pan-pan) — the same
+  universal Mayday/Pan-Pan distress-call format, taught for marine VHF here and aviation radio there. The catalog
+  card checks it with `isCompletedAnywhere()` (`src/app.js`'s `satisfiedFor`) and shows "Already covered via Ground
+  School → …" when a learner already mastered that course on ground-school's page — no import of ground-school's
+  code, just the shared origin storage.
+- `npm run sync-credentials` re-vendors the module after bumping the pin in `package.json`;
+  `test/credentials-sync.test.mjs` fails if the vendored copy ever drifts from the pin.
+- `test/credentials-cross-school.test.mjs` proves the wiring end to end with the two REAL course ids above (not a
+  made-up id) — including an actual headless-browser check that the "Already covered via …" text renders on the
+  `radio-vhf` catalog card once ground-school's completion is present in shared storage.
+
 ## Running it locally
 
 ```sh

@@ -199,7 +199,14 @@
         "47 CFR Part 80 (Stations in the Maritime Services)",
         "USCG/BoatUS Foundation: Calling for Help"
       ],
-      "art": true
+      "art": true,
+      "satisfiedBy": [
+        {
+          "repo": "ground-school",
+          "courseId": "distress",
+          "label": "Ground School \u2192 Mayday & pan-pan (the same universal Mayday/Pan-Pan distress-call format, just taught for aviation radio instead of marine VHF)"
+        }
+      ]
     },
     {
       "id": "knots",

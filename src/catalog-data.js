@@ -65,6 +65,15 @@ export const groupOf = (id) => GROUP_BY_SLUG.get(IDEAS.find((c) => c.id === id)?
 /** Prerequisites of a course (catalog "requires"). */
 export const requiresOf = (id) => IDEAS.find((c) => c.id === id)?.requires || [];
 
+/**
+ * Cross-school credit equivalents of a course (catalog "satisfiedBy"), or [] when the catalog
+ * entry declares none. Each entry is { repo, courseId, label } - see the credentials package's
+ * README "Catalog schema addition". Purely a data read: this module never contacts storage or
+ * knows any other repo's name; the engine (src/app.js, via the credit bridge) decides whether
+ * any entry is actually satisfied for the current learner.
+ */
+export const satisfiedByOf = (id) => IDEAS.find((c) => c.id === id)?.satisfiedBy || [];
+
 export function artFor(id) {
   return {
     src: `${ART_BASE}640/${id}.webp`,
