@@ -11,8 +11,13 @@ import pwcRules from './pwc-rules/index.js';
 import coldWaterSafety from './cold-water-safety/index.js';
 import fuelingSafety from './fueling-safety/index.js';
 import weatherTides from './weather-tides/index.js';
+import invasiveSpeciesBoatCleaning from './invasive-species-boat-cleaning/index.js';
+import sailingBasics from './sailing-basics/index.js';
+import marineEngineMaintenanceBasics from './marine-engine-maintenance-basics/index.js';
+import boatRampEtiquette from './boat-ramp-etiquette/index.js';
+import manOverboardProcedures from './man-overboard-procedures/index.js';
 
-export const COURSES = [buoyage, navrules, safetyEquipment, radioVhf, knots, trailering, pwcRules, coldWaterSafety, fuelingSafety, weatherTides];
+export const COURSES = [buoyage, navrules, safetyEquipment, radioVhf, knots, trailering, pwcRules, coldWaterSafety, fuelingSafety, weatherTides, invasiveSpeciesBoatCleaning, sailingBasics, marineEngineMaintenanceBasics, boatRampEtiquette, manOverboardProcedures];
 
 // Courses shown only with ?dev in the address (work in progress).
 export const DEV_COURSES = [];

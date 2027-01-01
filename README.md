@@ -7,10 +7,11 @@
 
 A boating-safety trainer that runs in your browser, built on the same drill engine as
 [AvioWeave Ground School](https://github.com/avioweave/ground-school) (flight training). Each course drills one
-piece of boater know-how until it sticks. All ten curriculum courses are complete, playable, and fact-checked
+piece of boater know-how until it sticks. All fifteen curriculum courses are complete, playable, and fact-checked
 against primary sources: aids to navigation (buoys and daymarks), navigation rules (who gives way), required
 safety equipment, VHF radio and the distress call, boat handling and knots, trailering, PWC rules, cold water
-and hypothermia safety, fueling safety, and weather and tides.
+and hypothermia safety, fueling safety, weather and tides, invasive species prevention (Clean, Drain, Dry),
+sailing basics, marine engine maintenance basics, boat ramp etiquette, and man overboard procedures.
 
 Live: https://avioweave.github.io/boating-school/ (once Pages is enabled for this repo)
 

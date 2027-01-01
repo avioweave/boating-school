@@ -1,7 +1,7 @@
 {
   "name": "@avioweave/boating-school",
   "version": "0.1.0",
-  "description": "AvioWeave Boating School. A browser boating-safety trainer: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, boat handling and knots, trailering, PWC rules, cold water and hypothermia safety, fueling safety, and weather and tides. Part of the AvioWeave family.",
+  "description": "AvioWeave Boating School. A browser boating-safety trainer: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, boat handling and knots, trailering, PWC rules, cold water and hypothermia safety, fueling safety, weather and tides, invasive species prevention, sailing basics, engine maintenance basics, boat ramp etiquette, and man overboard procedures. Part of the AvioWeave family.",
   "type": "module",
   "files": [
     "src/",

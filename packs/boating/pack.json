@@ -8,7 +8,7 @@
     "product": "Boating School"
   },
   "tagline": "Free study for recreational boaters, right in your browser: pick a topic and drill it until it sticks.",
-  "description": "Free, interactive study for recreational boaters in your browser: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, boat handling and knots, trailering, PWC rules, cold water and hypothermia safety, fueling safety, and weather and tides.",
+  "description": "Free, interactive study for recreational boaters in your browser: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, boat handling and knots, trailering, PWC rules, cold water and hypothermia safety, fueling safety, weather and tides, invasive species prevention, sailing basics, engine maintenance basics, boat ramp etiquette, and man overboard procedures.",
   "palette": {
     "--bg": "#071b24",
     "--panel": "#0d2a36",
@@ -30,7 +30,7 @@
   },
   "about": [
     "A study aid for recreational boaters, built on the same drill engine as AvioWeave Ground School (flight training): pick a topic and it teaches each new idea before testing it, then keeps bringing back whatever you still miss.",
-    "Sources are public-domain U.S. Coast Guard, FCC, NOAA and eCFR material (see docs/SOURCES.md for every course), plus Virginia's own boating statutes for the PWC-specific rules. All ten courses are complete and playable: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, boat handling and knots, trailering, PWC rules, cold water and hypothermia safety, fueling safety, and weather and tides. This is a study aid, not a substitute for a NASBLA-approved boating safety course where one is legally required."
+    "Sources are public-domain U.S. Coast Guard, FCC, NOAA, U.S. Fish & Wildlife Service and eCFR material (see docs/SOURCES.md for every course), plus Virginia's own boating statutes for the PWC-specific rules and well-established sailing/seamanship terminology for sailing basics and man overboard procedures. All fifteen courses are complete and playable: aids to navigation, navigation rules, required safety equipment, VHF radio and the distress call, boat handling and knots, trailering, PWC rules, cold water and hypothermia safety, fueling safety, weather and tides, invasive species prevention, sailing basics, engine maintenance basics, boat ramp etiquette, and man overboard procedures. This is a study aid, not a substitute for a NASBLA-approved boating safety course where one is legally required."
   ],
   "credits": [
     {

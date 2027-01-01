@@ -212,6 +212,80 @@ against current NOAA National Weather Service and NOAA Tides and Currents public
    sources above and this site's own knots course (Course 6 prior to this addition); no single regulation number
    applies to them.
 
+## Invasive species: Clean, Drain, Dry
+
+Course 11 of AvioWeave Boating School. Facts in `packs/boating/courses/invasive-species-boat-cleaning/index.js` are
+checked against current U.S. Fish & Wildlife Service public material, not memory:
+
+1. **U.S. Fish & Wildlife Service, "Clean, Drain, Dry"**: <https://www.fws.gov/story/clean-drain-dry> — the
+   core three-step (plus Dispose, for anglers) routine, the recommended water temperatures, and the five-day dry
+   time.
+2. **U.S. Fish & Wildlife Service, "Protect Your Waters"** (Stop Aquatic Hitchhikers! campaign):
+   <https://www.fws.gov/initiative/fishing/protect-your-waters> — why AIS matter, how they spread, and the
+   motorized/non-motorized watercraft-specific checklists.
+3. **Stop Aquatic Hitchhikers! campaign, "How You Can Help"**: <https://stopaquatichitchhikers.org/prevention> —
+   the same Clean Drain Dry guidance as run by the campaign's own site.
+
+## Sailing basics
+
+Course 12 of AvioWeave Boating School. Facts in `packs/boating/courses/sailing-basics/index.js` reflect standard,
+widely-taught points-of-sail terminology (the no-go zone, close-hauled/beam-reach/running, tacking vs. jibing, in
+irons, port vs. starboard tack) as presented in U.S. Sailing-affiliated beginner sailing instruction, plus the
+federal right-of-way rule between two sailboats:
+
+1. **U.S. Sailing Association education resources**: <https://www.ussailing.org/education/> — the national
+   governing body for the sport; its affiliated instructor programs teach this exact terminology.
+2. **33 CFR Part 83 (Inland Navigation Rules), Rule 12**: <https://www.ecfr.gov/current/title-33/part-83> —
+   the rule that a sailing vessel on port tack keeps clear of one on starboard tack when they might collide.
+
+## Marine engine maintenance basics
+
+Course 13 of AvioWeave Boating School. Facts in `packs/boating/courses/marine-engine-maintenance-basics/index.js`
+are checked against current BoatUS Foundation public material, not memory:
+
+1. **BoatUS Foundation, "Boat Maintenance: Engines"**: <https://boatus.org/preserving-clean-water/boat-maintenance/engines/> —
+   oil/fluid changes, fuel filter changes, ethanol fuel behavior, and bilge-oil care.
+2. **BoatUS Foundation, "Preventative Maintenance"**: <https://boatus.org/study-guide/the-boat/preventative-maintenance/> —
+   spring fitting-out checks (zincs, prop, hoses, battery terminals) and fuel-system maintenance (water in fuel,
+   filter inspection).
+3. **BoatUS, "Time-Tested Spring Boat Launch Checklist"**: <https://www.boatus.com/news-room/release/time-tested-spring-boat-launch-checklist-from> —
+   the spring commissioning checklist this course's "seasonal" item summarizes.
+4. **BoatUS Foundation, "Essential Pre-Departure Boating Checklist"** (video): <https://www.youtube.com/watch?v=Z-pR4pBc4DU> —
+   the pre-departure sequence (seacocks, blower, oil/coolant, steering and controls) before casting off.
+
+## Boat ramp etiquette
+
+Course 14 of AvioWeave Boating School. Facts in `packs/boating/courses/boat-ramp-etiquette/index.js` are checked
+against current state boating-agency and marina ramp-etiquette guides, not memory:
+
+1. **Discover Boating, "Boat Ramp Etiquette 101"**: <https://discoverboating.com/resources/returning-to-the-ramp-and-heading-home> —
+   staging-area prep, launch/retrieve sequence, and the courtesy-dock convention.
+2. **Oregon State Marine Board, "The Art of Boat Launching"**: <https://oregon.gov/osmb/boater-info/pages/art-of-boat-launching.aspx> —
+   pre-ramp checks (drain plug, tie-downs, trailer lights) and paddler/motorized-boater shared-ramp courtesy.
+3. **Marathon, FL, "Public Boat Ramps" guide**: <https://ci.marathon.fl.us/departments/marina/public_boat_ramps.php> —
+   the two-person launch/retrieve convention and "the line is trailers, not boats in the water."
+4. **Park District of Highland Park, "Boat Ramp Launch Etiquette"**: <https://pdhp.org/park-ave-boating-facility/boat-ramp-launch-etiquette> —
+   the courtesy-dock time limit and why power-loading is discouraged/prohibited.
+5. **New Jersey Fish & Wildlife, "Boat Ramp Guide"**: <https://nj.gov/dep/fgw/pdf/boat_ramp_guide.pdf> —
+   offering help to a struggling boater and practicing trailer backing away from the ramp first.
+
+## Man overboard procedures
+
+Course 15 of AvioWeave Boating School. Facts in `packs/boating/courses/man-overboard-procedures/index.js` are
+checked against standard man-overboard recovery-turn reference material, not memory:
+
+1. **Wikipedia, "Man overboard rescue turn"**: <https://en.wikipedia.org/wiki/Man_overboard_rescue_turn> — the
+   Anderson (quick), Williamson and Scharnow turn definitions, including the approximate heading-change figures
+   (60 degrees for Williamson, about 240 for Scharnow) and when each is preferred.
+2. **Open Exam Prep, USCG OUPV study guide, "Man Overboard & Recovery"**:
+   <https://open-exam-prep.com/study-guides/uscg-oupv/deck-safety/man-overboard-recovery> — the immediate-action
+   sequence (shout, flotation, spotter, MOB button) and the upwind-approach, dead-slow, engine-neutral recovery
+   steps.
+3. **Anna Maria Island Power Squadron, "Man Overboard Procedure"**: <https://usps.org/annamaria/Topics_MOB.html> —
+   the one-knot approach-speed guidance for the final approach.
+4. **Yachting Magazine, "The Worst Time of Your Life"**: <https://yachtingmagazine.com/worst-time-your-life-0> —
+   the quick-stop steering sequence (turn toward the side the person fell from to clear the props).
+
 ## Virginia's boater education requirement
 
 Virginia Department of Wildlife Resources (DWR):

@@ -57,6 +57,27 @@
       "order": 6,
       "art": null,
       "line": "The extra rules that apply to personal watercraft."
+    },
+    {
+      "slug": "stewardship",
+      "title": "Stewardship",
+      "order": 7,
+      "art": null,
+      "line": "Keeping invasive species from spreading between waters."
+    },
+    {
+      "slug": "sailing",
+      "title": "Sailing",
+      "order": 8,
+      "art": null,
+      "line": "Points of sail, tacking and jibing for boaters under sail."
+    },
+    {
+      "slug": "maintenance",
+      "title": "Maintenance",
+      "order": 9,
+      "art": null,
+      "line": "Keeping the engine and systems in good working order."
     }
   ],
   "paths": [
@@ -326,6 +347,127 @@
         "NWS: Marine Forecasts FAQ",
         "NOAA: What are Tides",
         "NOAA Tides and Currents: Tides and Tidal Datums"
+      ],
+      "art": false
+    },
+    {
+      "id": "invasive-species-boat-cleaning",
+      "title": "Invasive species: Clean, Drain, Dry",
+      "section": "curriculum",
+      "status": "building",
+      "group": "stewardship",
+      "summary": "Why aquatic invasive species matter, and the Clean, Drain, Dry (and Dispose) routine that keeps them from moving between waterbodies on your boat and gear.",
+      "notes": "",
+      "cover": [
+        "The Clean, Drain, Dry routine",
+        "Inspecting the hull, trailer and gear before leaving the water",
+        "Draining everything that holds water",
+        "Drying for five days between waterbodies",
+        "Zebra mussels and invasive plants like hydrilla",
+        "Never releasing live bait or aquarium pets"
+      ],
+      "related": [],
+      "sources": [
+        "U.S. Fish & Wildlife Service: Clean, Drain, Dry",
+        "U.S. Fish & Wildlife Service: Protect Your Waters (Stop Aquatic Hitchhikers!)"
+      ],
+      "art": false
+    },
+    {
+      "id": "sailing-basics",
+      "title": "Sailing basics",
+      "section": "curriculum",
+      "status": "building",
+      "group": "sailing",
+      "summary": "The points of sail and the no-go zone, tacking and jibing, port vs. starboard tack, and the right-of-way rule between two sailboats.",
+      "notes": "",
+      "cover": [
+        "The no-go zone and why no boat sails straight into the wind",
+        "Close-hauled, beam reach and running",
+        "Tacking vs. jibing",
+        "Being \"in irons\" and how to get out",
+        "Port tack vs. starboard tack, and who has the right of way"
+      ],
+      "related": [
+        "navrules"
+      ],
+      "sources": [
+        "Points of sail, the no-go zone, tacking and jibing (U.S. Sailing-affiliated beginner instruction)",
+        "33 CFR Part 83 (Inland Navigation Rules), Rule 12"
+      ],
+      "art": false
+    },
+    {
+      "id": "marine-engine-maintenance-basics",
+      "title": "Marine engine maintenance basics",
+      "section": "curriculum",
+      "status": "building",
+      "group": "maintenance",
+      "summary": "The pre-departure engine check, fluid/hose/prop/zinc inspection, fuel and filter care, battery terminal safety, and a spring commissioning check.",
+      "notes": "",
+      "cover": [
+        "The pre-departure engine check",
+        "Checking fluids, hoses, clamps and belts",
+        "Inspecting the prop and zinc anodes",
+        "Fuel filters, water in fuel and ethanol blends",
+        "Battery terminal safety and spring commissioning"
+      ],
+      "related": [
+        "fueling-safety"
+      ],
+      "sources": [
+        "BoatUS Foundation: Boat Maintenance -- Engines",
+        "BoatUS Foundation: Preventative Maintenance",
+        "BoatUS: Time-Tested Spring Boat Launch Checklist"
+      ],
+      "art": false
+    },
+    {
+      "id": "boat-ramp-etiquette",
+      "title": "Boat ramp etiquette",
+      "section": "curriculum",
+      "status": "building",
+      "group": "trailering",
+      "summary": "Staging, launching, courtesy docks and retrieving -- the unwritten rules that keep one boater from tying up the ramp for everyone else.",
+      "notes": "",
+      "cover": [
+        "Prepping in the staging area, not on the ramp",
+        "Using two people to launch and retrieve",
+        "The line is trailers, not boats in the water",
+        "Courtesy docks and never blocking the ramp",
+        "Why power-loading is a problem"
+      ],
+      "related": [
+        "trailering"
+      ],
+      "sources": [
+        "Discover Boating: Boat Ramp Etiquette 101",
+        "Oregon State Marine Board: The Art of Boat Launching"
+      ],
+      "art": false
+    },
+    {
+      "id": "man-overboard-procedures",
+      "title": "Man overboard procedures",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
+      "summary": "The immediate actions, the Anderson, Williamson and Scharnow recovery turns, and how to approach and recover a person safely once alongside.",
+      "notes": "",
+      "cover": [
+        "Shout, point and throw flotation immediately",
+        "Marking the position with the GPS/chartplotter MOB button",
+        "The Anderson (quick), Williamson and Scharnow turns",
+        "Approaching from upwind, dead slow",
+        "Recovering with the engine in neutral"
+      ],
+      "related": [
+        "safety-equipment",
+        "cold-water-safety"
+      ],
+      "sources": [
+        "Wikipedia: Man overboard rescue turn (Anderson, Williamson, Scharnow)",
+        "Open Exam Prep, USCG OUPV: Man Overboard & Recovery"
       ],
       "art": false
     }
