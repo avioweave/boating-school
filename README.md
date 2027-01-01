@@ -7,9 +7,10 @@
 
 A boating-safety trainer that runs in your browser, built on the same drill engine as
 [AvioWeave Ground School](https://github.com/avioweave/ground-school) (flight training). Each course drills one
-piece of boater know-how until it sticks. All five curriculum courses are complete, playable, and fact-checked
+piece of boater know-how until it sticks. All ten curriculum courses are complete, playable, and fact-checked
 against primary sources: aids to navigation (buoys and daymarks), navigation rules (who gives way), required
-safety equipment, VHF radio and the distress call, and boat handling and knots.
+safety equipment, VHF radio and the distress call, boat handling and knots, trailering, PWC rules, cold water
+and hypothermia safety, fueling safety, and weather and tides.
 
 Live: https://avioweave.github.io/boating-school/ (once Pages is enabled for this repo)
 
@@ -50,6 +51,21 @@ School" below for exactly what that means in practice.
    channels, the Mayday/Pan-Pan/Securite call formats, and digital selective calling (DSC) basics (47 CFR Part 80).
 5. **Boat handling and knots** — the cleat hitch, bowline, clove hitch and round turn and two half hitches;
    docking and anchoring basics; the float plan; and basic weather judgment.
+6. **Trailering** — matching tow vehicle and trailer, the pre-tow checklist (coupler and ball match, safety
+   chains, tires, wheel bearings, lights, tie-downs, drain plug, outboard position), and launch-ramp etiquette
+   (USCG Auxiliary, Safe Trailering Operations; BoatUS trailering checklist).
+7. **PWC rules** — the extra rules for personal watercraft on top of every other motorboat rule: minimum age,
+   wearable life jackets, the engine cutoff lanyard, no operation between sunset and sunrise, the 50-foot
+   no-wake rule, and reckless operation (Code of Virginia Title 29.1, Chapter 7, Article 4).
+8. **Cold water and hypothermia safety** — why cold water cools the body about 25x faster than air, the four
+   stages of cold-water immersion, the 1-10-1 principle, and the HELP and huddle positions (USCG Cold Water
+   Survival & Hypothermia).
+9. **Fueling safety** — the refueling routine that prevents most onboard fires and explosions (shut down and
+   close up, fill portable tanks ashore, then ventilate, run the blower 4 minutes and do the sniff test before
+   starting the engine), plus carbon monoxide awareness (USCG Boating Safety Circular BSC-83; 33 CFR 183.610).
+10. **Weather and tides** — reading a marine forecast and the NOAA WX channels, small craft advisories vs. gale
+   warnings, and tide/tidal-current basics (semidiurnal tides, flood/ebb current, slack water) that affect
+   anchoring and docking (NOAA National Weather Service; NOAA Tides and Currents).
 
 Every new mark, rule or skill is taught on an intro card before it is ever tested; there is no clock; "?" reveals
 the answer and counts as learning, not a miss; a round ends on a break card; progress is saved per browser and

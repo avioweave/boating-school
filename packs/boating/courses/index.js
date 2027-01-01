@@ -6,8 +6,13 @@ import safetyEquipment from './safety-equipment/index.js';
 import navrules from './navrules/index.js';
 import radioVhf from './radio-vhf/index.js';
 import knots from './knots/index.js';
+import trailering from './trailering/index.js';
+import pwcRules from './pwc-rules/index.js';
+import coldWaterSafety from './cold-water-safety/index.js';
+import fuelingSafety from './fueling-safety/index.js';
+import weatherTides from './weather-tides/index.js';
 
-export const COURSES = [buoyage, navrules, safetyEquipment, radioVhf, knots];
+export const COURSES = [buoyage, navrules, safetyEquipment, radioVhf, knots, trailering, pwcRules, coldWaterSafety, fuelingSafety, weatherTides];
 
 // Courses shown only with ?dev in the address (work in progress).
 export const DEV_COURSES = [];

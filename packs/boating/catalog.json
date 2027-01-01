@@ -43,6 +43,20 @@
       "order": 4,
       "art": null,
       "line": "Practical knots and terms every boater should know."
+    },
+    {
+      "slug": "trailering",
+      "title": "Trailering",
+      "order": 5,
+      "art": null,
+      "line": "Getting the boat to the water and back, safely."
+    },
+    {
+      "slug": "pwc",
+      "title": "PWC",
+      "order": 6,
+      "art": null,
+      "line": "The extra rules that apply to personal watercraft."
     }
   ],
   "paths": [
@@ -187,6 +201,133 @@
         "USCG: A Boater's Guide to the Federal Requirements for Recreational Boats"
       ],
       "art": true
+    },
+    {
+      "id": "trailering",
+      "title": "Trailering",
+      "section": "curriculum",
+      "status": "building",
+      "group": "trailering",
+      "summary": "Match tow vehicle and trailer, run the pre-tow checklist (coupler, chains, tires, bearings, lights, tie-downs), and handle the launch ramp.",
+      "notes": "",
+      "cover": [
+        "Coupler and hitch ball match, safety chains",
+        "Tire, bearing and light checks",
+        "Tie-downs: winch strap plus transom straps",
+        "The drain plug and outboard/outdrive position",
+        "Staging area, backing down, and driving with a trailer"
+      ],
+      "related": [
+        "knots"
+      ],
+      "sources": [
+        "USCG Auxiliary: Safe Trailering Operations",
+        "BoatUS: Trailering Checklist -- Going On The Road"
+      ],
+      "art": false
+    },
+    {
+      "id": "pwc-rules",
+      "title": "PWC rules",
+      "section": "curriculum",
+      "status": "building",
+      "group": "pwc",
+      "summary": "The extra rules for personal watercraft on top of every other motorboat rule: age, life jackets, the cutoff lanyard, no-wake zones, reckless operation and night operation.",
+      "notes": "",
+      "cover": [
+        "What counts as a PWC",
+        "Minimum age and the boating-education requirement",
+        "Life jackets and the engine cutoff lanyard",
+        "No operation between sunset and sunrise",
+        "The 50-foot no-wake rule and reckless operation"
+      ],
+      "related": [
+        "safety-equipment",
+        "navrules"
+      ],
+      "sources": [
+        "Code of Virginia \u00a7\u00a7 29.1-748, 29.1-749",
+        "4VAC15-430-30",
+        "Virginia DWR, PWC Regulations",
+        "36 CFR 3.9"
+      ],
+      "art": false
+    },
+    {
+      "id": "cold-water-safety",
+      "title": "Cold water and hypothermia safety",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
+      "summary": "Why cold water is more dangerous than cold air, the four stages of immersion, the 1-10-1 principle, and the HELP and huddle positions.",
+      "notes": "",
+      "cover": [
+        "Why cold water cools the body 25x faster than air",
+        "The four stages of cold-water immersion",
+        "The 1-10-1 principle",
+        "The HELP and huddle positions",
+        "Dressing for the water, not the air"
+      ],
+      "related": [
+        "safety-equipment"
+      ],
+      "sources": [
+        "USCG: Cold Water Survival & Hypothermia",
+        "USCG: PFD Selection, Use, Wear & Care"
+      ],
+      "art": false
+    },
+    {
+      "id": "fueling-safety",
+      "title": "Fueling safety",
+      "section": "curriculum",
+      "status": "building",
+      "group": "safety",
+      "summary": "The refueling routine that prevents most onboard fires: shut down and close up, fill portable tanks ashore, then ventilate, blower and sniff test before starting the engine. Plus carbon monoxide awareness.",
+      "notes": "",
+      "cover": [
+        "Why most boat fires happen at fueling",
+        "Before, during and after the fueling routine",
+        "The 4-minute blower rule and the sniff test",
+        "Carbon monoxide: a silent, often-missed danger",
+        "Why boats need ventilation systems at all"
+      ],
+      "related": [
+        "safety-equipment"
+      ],
+      "sources": [
+        "USCG Boating Safety Circular BSC-83",
+        "USCG: A Boater's Guide to the Federal Requirements for Recreational Boats",
+        "33 CFR 183.610, 183.620"
+      ],
+      "art": false
+    },
+    {
+      "id": "weather-tides",
+      "title": "Weather and tides",
+      "section": "curriculum",
+      "status": "building",
+      "group": "navigation",
+      "summary": "Read a marine forecast, know a small craft advisory from a gale warning, and understand how tides and tidal currents affect anchoring, docking and passage planning.",
+      "notes": "",
+      "cover": [
+        "NOAA weather channels on VHF and marine forecasts",
+        "Small craft advisories, gale and storm warnings",
+        "Semidiurnal tides, flood and ebb currents, slack water",
+        "How tide range affects anchor scope",
+        "Watching the sky and barometer underway"
+      ],
+      "related": [
+        "radio-vhf",
+        "knots"
+      ],
+      "sources": [
+        "NWS: NOAA Weather Radio Marine Frequencies",
+        "NWS: Marine Forecasts FAQ",
+        "NOAA: What are Tides",
+        "NOAA Tides and Currents: Tides and Tidal Datums"
+      ],
+      "art": false
     }
   ]
 }

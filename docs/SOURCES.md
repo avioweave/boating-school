@@ -122,8 +122,95 @@ Course 6 of AvioWeave Boating School. Facts in `packs/boating/courses/knots/inde
 
 ## Other catalog topics (planned, not yet built)
 
-None remaining: all five curriculum courses (buoyage, navigation rules, required safety equipment, VHF radio,
-and boat handling and knots) are built and released as of this writing.
+None remaining: all ten curriculum courses (buoyage, navigation rules, required safety equipment, VHF radio,
+boat handling and knots, trailering, PWC rules, cold water and hypothermia safety, fueling safety, and weather
+and tides) are built and released as of this writing.
+
+## Trailering
+
+Course 6 of AvioWeave Boating School. Facts in `packs/boating/courses/trailering/index.js` are checked against:
+
+1. **USCG Auxiliary, "Safe Trailering Operations"** (public boating-safety education material):
+   <https://wow.uscgaux.info/Uploads_wowII/092/Safe_Trailering_Operations.pdf> — hitch classes, safety chain
+   attachment and slack, wheel bearing maintenance, and the documented root causes of trailering mishaps
+   (coupler/chain failures, tire/bearing failures, launch/recovery damage).
+2. **BoatUS, "Trailering Checklist: Going On The Road"** (public trailering checklist):
+   <https://www.boatus.com/expert-advice/expert-advice-archive/2012/march/trailering-checklist-going-on-the-road> —
+   coupler and ball matching, tire pressure and tread, the bearing hand-shake check, tie-downs (winch strap plus
+   transom straps), the drain plug, and raising the outboard/outdrive for the road.
+3. Staging, backing down, and driving with a trailer (wide turns, longer stopping distances) follow the same
+   BoatUS/Discover Boating launch-and-drive guidance, consistent with the USCG Auxiliary material above.
+
+## PWC rules
+
+Course 7 of AvioWeave Boating School. Facts in `packs/boating/courses/pwc-rules/index.js` are checked against
+the current Code of Virginia and Virginia Administrative Code text, plus the federal baseline used on National
+Park Service waters, not memory:
+
+1. **Code of Virginia § 29.1-748 (Restrictions on operation) and § 29.1-749 (Owner permitting violation)**,
+   Article 4, Personal Watercraft: <https://law.lis.virginia.gov/vacodefull/title29.1/chapter7/article4/> —
+   minimum age (16, or 14-15 with an approved course), the wearable-PFD requirement (inflatables excluded), the
+   engine cutoff lanyard, no operation between sunset and sunrise, the passenger-capacity limit, the 50-foot
+   no-wake rule, and the named examples of reckless operation.
+2. **4VAC15-430-30 — Personal flotation devices required**:
+   <https://law.lis.virginia.gov/admincode/title4/agency15/chapter430/section30/> — confirms the PWC-specific
+   wearable-PFD rule in the administrative code.
+3. **Virginia DWR, Personal Watercraft (PWC) Regulations**: <https://dwr.virginia.gov/pwc-regulations/> —
+   plain-language summary of the statute, used to check the course's own wording; also the source for "PWC" as a
+   motorboat under 16 feet with an inboard jet-pump motor, ridden rather than sat inside.
+4. **36 CFR 3.9 — National Park Service PWC baseline rule**: <https://www.ecfr.gov/current/title-36/chapter-I/part-3> —
+   used for the wake-jumping-within-100-feet rule, which is a federal-waters baseline rather than a universal
+   state rule (the course says so explicitly).
+
+## Cold water and hypothermia safety
+
+Course 8 of AvioWeave Boating School. Facts in `packs/boating/courses/cold-water-safety/index.js` are checked
+against current U.S. Coast Guard public safety material, not memory:
+
+1. **USCG, "Cold Water Survival & Hypothermia — You May Not Know As Much As You Think"**:
+   <https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/CVC3/notice/flyers/Cold_Water_Survival_Hypothermia.pdf> —
+   the four stages of cold-water immersion (cold shock, swimming failure, hypothermia, post-rescue collapse).
+2. **USCG, "PFD Selection, Use, Wear & Care"**: <https://www.dco.uscg.mil/ENG-4/PFDSel> — the 70°F threshold and
+   the figure that cold water cools the body about 25 times faster than air at the same temperature.
+3. The 1-10-1 principle and the HELP/huddle positions are widely-taught cold-water survival concepts consistent
+   with the USCG sources above; no single regulation number applies to them (they are survival technique, not a
+   legal requirement).
+
+## Fueling safety
+
+Course 9 of AvioWeave Boating School. Facts in `packs/boating/courses/fueling-safety/index.js` are checked
+against current USCG public material and federal regulation text, not memory:
+
+1. **USCG Boating Safety Circular BSC-83**: <https://uscgboating.org/library/boating-safety-circulars/BSC83.pdf> —
+   the refueling precautions (close hatches, shut off engines/smoking, fill portable tanks on the dock) and the
+   ventilation routine (run the blower at least 4 minutes, do the "sniff test," don't start if fumes remain).
+2. **USCG, "A Boater's Guide to the Federal Requirements for Recreational Boats"** (Nov. 2023 revision) —
+   the same fueling-precautions wording and the carbon monoxide section (symptoms easily mistaken for seasickness
+   or intoxication; keep people off the rear deck/swim platform while engines or a generator run).
+3. **33 CFR 183.610, 183.620 — Ventilation systems**: <https://www.ecfr.gov/current/title-33/part-183> — the
+   federal requirement for a ventilation system (natural or powered) in any compartment with a gasoline engine or
+   fuel tank, and the exact wording required on the boat's own blower warning label.
+
+## Weather and tides
+
+Course 10 of AvioWeave Boating School. Facts in `packs/boating/courses/weather-tides/index.js` are checked
+against current NOAA National Weather Service and NOAA Tides and Currents public material, not memory:
+
+1. **NWS, "NOAA Weather Radio Marine Frequencies and Information"**: <https://www.weather.gov/marine/wxradio> —
+   the WX1-WX7 marine VHF channel mapping to NOAA Weather Radio frequencies.
+2. **NWS, "National Weather Service Marine Forecasts FAQ"**: <https://www.weather.gov/marine/faq> — the small
+   craft advisory definition (no fixed size threshold; depends on conditions, boat type and operator experience).
+3. **NWS, "Safeboating Marine Forecast"**: <https://www.weather.gov/safety/safeboating-marine> — what a marine
+   forecast covers (wind, waves, significant weather, usually as a 12-hour range) and the relationship between a
+   small craft advisory and a gale/storm warning.
+4. **NOAA, "What are Tides"** (Ocean Service education): <https://oceanservice.noaa.gov/education/tutorial_tides/tides01_intro.html> —
+   the basic tide/tidal-current/flood/ebb/slack-water definitions.
+5. **NOAA Tides and Currents, "Tides and Tidal Datums"**:
+   <https://tidesandcurrents.noaa.gov/publications/Understanding_Tides_by_Steacy_finalFINAL11_30.pdf> —
+   semidiurnal vs. mixed vs. diurnal tides, and the precise definition of slack water.
+6. Anchor scope and tidal range, and current effects on docking, follow seamanship practice consistent with the
+   sources above and this site's own knots course (Course 6 prior to this addition); no single regulation number
+   applies to them.
 
 ## Virginia's boater education requirement
 
